@@ -1,7 +1,6 @@
 ---
-title: Test Pages CMS
+title: Test Pages CMS — zapis
 ---
-
 # Próbny artykuł
 
 Tekst do bezpiecznego sprawdzenia edytora.
